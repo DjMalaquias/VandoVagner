@@ -1,0 +1,14 @@
+D:\Vando Vagner\DS-Luiz\HelloWorld\bin\Debug\net10.0\HelloWorld.exe
+D:\Vando Vagner\DS-Luiz\HelloWorld\bin\Debug\net10.0\HelloWorld.deps.json
+D:\Vando Vagner\DS-Luiz\HelloWorld\bin\Debug\net10.0\HelloWorld.runtimeconfig.json
+D:\Vando Vagner\DS-Luiz\HelloWorld\bin\Debug\net10.0\HelloWorld.dll
+D:\Vando Vagner\DS-Luiz\HelloWorld\bin\Debug\net10.0\HelloWorld.pdb
+D:\Vando Vagner\DS-Luiz\HelloWorld\obj\Debug\net10.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+D:\Vando Vagner\DS-Luiz\HelloWorld\obj\Debug\net10.0\HelloWorld.AssemblyInfoInputs.cache
+D:\Vando Vagner\DS-Luiz\HelloWorld\obj\Debug\net10.0\HelloWorld.AssemblyInfo.cs
+D:\Vando Vagner\DS-Luiz\HelloWorld\obj\Debug\net10.0\HelloWorld.csproj.CoreCompileInputs.cache
+D:\Vando Vagner\DS-Luiz\HelloWorld\obj\Debug\net10.0\HelloWorld.dll
+D:\Vando Vagner\DS-Luiz\HelloWorld\obj\Debug\net10.0\refint\HelloWorld.dll
+D:\Vando Vagner\DS-Luiz\HelloWorld\obj\Debug\net10.0\HelloWorld.pdb
+D:\Vando Vagner\DS-Luiz\HelloWorld\obj\Debug\net10.0\HelloWorld.genruntimeconfig.cache
+D:\Vando Vagner\DS-Luiz\HelloWorld\obj\Debug\net10.0\ref\HelloWorld.dll
